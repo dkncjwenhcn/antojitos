@@ -1,16 +1,23 @@
 function entrar(){
 
-document.getElementById("intro").style.display="none";
 
-document.getElementById("loader").style.display="flex";
+document.getElementById("intro")
+.style.display="none";
+
+
+document.getElementById("loader")
+.style.display="flex";
+
 
 
 setTimeout(()=>{
 
-document.getElementById("loader").style.display="none";
+
+document.getElementById("loader")
+.style.display="none";
 
 
-},2000)
+},2500);
 
 
 }
@@ -18,15 +25,21 @@ document.getElementById("loader").style.display="none";
 
 
 
+
+
 function mostrar(nombre){
+
 
 
 document.querySelectorAll(".categoria")
 .forEach(x=>{
 
+
 x.classList.add("oculto");
 
+
 });
+
 
 
 document.querySelector("."
@@ -39,11 +52,14 @@ document.querySelector("."
 
 
 
+
+
 function correo(){
 
 
-location.href=
-"mailto:correo@ejemplo.com?subject=Sugerencia Antojitos Lety";
+location.href =
+
+"mailto:diegomartineztorres2004@gmail.com?subject=Queja o sugerencia Antojitos Lety&body=Hola, quiero enviar una sugerencia:";
 
 
 }
@@ -52,9 +68,12 @@ location.href=
 
 
 
-// particulas
 
-for(let i=0;i<40;i++){
+
+// PARTICULAS
+
+
+for(let i=0;i<45;i++){
 
 
 let p=document.createElement("span");
@@ -62,14 +81,13 @@ let p=document.createElement("span");
 
 p.style.left=Math.random()*100+"%";
 
-p.style.animationDelay=
-Math.random()*8+"s";
+
+p.style.animationDelay=Math.random()*8+"s";
 
 
 document
 .getElementById("particles")
 .appendChild(p);
-
 
 
 }
